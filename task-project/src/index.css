@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Golos+Text:wght@400;500;600;700&display=swap');
+
+.heading {
+  font-family: "DM Serif Display", serif;
+}
+
+.body {
+  font-family: "Golos Text", sans-serif;
+}
